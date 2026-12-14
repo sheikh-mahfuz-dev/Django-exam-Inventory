@@ -1,0 +1,13 @@
+<header class="bg-gradient-to-r from-indigo-700 to-indigo-500 shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+        <a href="{% url 'product_list' %}" class="text-white text-xl font-bold tracking-wide">
+            Mini Inventory
+        </a>
+        <nav class="flex items-center gap-2 text-sm font-medium">
+            <a href="{% url 'product_list' %}" class="text-white/90 hover:bg-white/20 px-3 py-2 rounded-lg transition">Products</a>
+            <a href="{% url 'product_add' %}" class="text-white/90 hover:bg-white/20 px-3 py-2 rounded-lg transition">Add Product</a>
+            <a href="{% url 'movement_list' %}" class="text-white/90 hover:bg-white/20 px-3 py-2 rounded-lg transition">Movement Ledger</a>
+            <a href="/admin/" class="bg-white text-indigo-700 px-3 py-2 rounded-lg hover:bg-indigo-50 transition">Admin</a>
+        </nav>
+    </div>
+</header>
